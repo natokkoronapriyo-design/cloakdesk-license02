@@ -1,0 +1,12 @@
+{
+  "app_enabled": true,
+  "maintenance_message": "App is under maintenance. Contact Soyaib Hasan.",
+  "keys": {
+    "SOYAIB-DEMO-0001": {
+      "active": true,
+      "expires_at": "lifetime",
+      "device_id": "",
+      "note": "Admin Test Key"
+    }
+  }
+}
